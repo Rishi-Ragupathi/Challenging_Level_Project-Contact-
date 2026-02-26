@@ -16,7 +16,6 @@ public class Main {
         } else {
             phoneBook = new PhoneBook(null);
         }
-
         menu();
     }
 
